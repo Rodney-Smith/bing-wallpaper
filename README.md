@@ -1,5 +1,5 @@
 
-![Microsoft Bing Icon](custom_components/bing_wallpaper/brands/icon.png)
+![Microsoft Bing Icon](custom_components/bing_wallpaper/brand/icon.png)
 # Bing Wallpaper
 
 
