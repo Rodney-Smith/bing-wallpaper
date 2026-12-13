@@ -4,14 +4,13 @@
 
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg?style=for-the-badge)](https://github.com/hacs/integration)
-[![buymeacoffee](https://img.shields.io/badge/buy%20me%20a%20coffee-%23FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/ndesgranges)
 
 Bing Wallpaper aims to provide a very simple integration to expose an image (as an entity) from Bing Wallpaper to Home Assistant and refresh it regularly.
 
 
 ## Installation
 
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=ndesgranges&repository=bing-wallpaper&category=integration)
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Rodney-Smith&repository=bing-wallpaper&category=integration)
 
 OR
 
@@ -19,7 +18,7 @@ OR
 2. Open HACS in Home Assistant
 3. On the top right side, click the three dot and click `Custom repositories`
 4. Where asked for a URL, paste the link of this repository:
-https://github.com/ndesgranges/bing-wallpaper
+https://github.com/Rodney-Smith/bing-wallpaper
 5. Where asked for a type, select `integration`
 6. Click the download button. ⬇️
 
@@ -43,7 +42,7 @@ https://github.com/ndesgranges/bing-wallpaper
 
 ## TODO
 
-See the [list of tasks to do](https://github.com/ndesgranges/bing-wallpaper/issues?q=is%3Aissue%20state%3Aopen%20label%3Aaccepted)
+See the [list of tasks to do](https://github.com/Rodney-Smith/bing-wallpaper/issues?q=is%3Aissue%20state%3Aopen%20label%3Aaccepted)
 
 
 ## Example
@@ -64,4 +63,4 @@ https://github.com/user-attachments/assets/d814dd75-b7fc-4340-aea6-4e71ca74059f
 
 ## Credits
 
-This project is powered by [TimothyYe/bing-wallpaper](https://github.com/TimothyYe/bing-wallpaper)
+This project pulls pictures straight from Bing.
