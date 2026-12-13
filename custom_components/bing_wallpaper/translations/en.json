@@ -2,7 +2,7 @@
     "config": {
         "step": {
             "user": {
-                "description": "Add a instance of Bing Wallpaper. If you need help with the configuration have a look here: https://github.com/Rodney-Smith/bing-wallpaper",
+                "description": "Add an instance of Bing Wallpaper. For help, use the Documentation link on the integration page.",
                 "data": {
                     "name": "Name",
                     "refresh_rate": "Refresh rate of the image in minutes",
@@ -13,7 +13,7 @@
             }
         },
         "error": {
-            "name_exist": "A Bing Wallpaper instane with this name already exist",
+            "name_exist": "A Bing Wallpaper instance with this name already exists",
             "invalid_index": "The value provided for index is not valid, see documentation",
             "unknown": "Unknown error occurred."
         },
@@ -24,7 +24,7 @@
     "options": {
         "step": {
             "init": {
-                "description": "Modify the instance of Bing Wallpaper. If you need help with the configuration have a look here: https://github.com/Rodney-Smith/bing-wallpaper",
+                "description": "Modify the instance of Bing Wallpaper. For help, use the Documentation link on the integration page.",
                 "data": {
                     "refresh_rate": "Refresh rate of the image in minutes",
                     "index": "Index (offset of the day for the image of the day)",
