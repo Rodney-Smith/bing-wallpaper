@@ -2,7 +2,7 @@
     "domain": "bing_wallpaper",
     "name": "Bing Wallpaper",
     "codeowners": [
-        "@ndesgranges"
+        "@Rodney-Smith"
     ],
     "config_flow": true,
     "dependencies": [
