@@ -2,7 +2,7 @@
     "config": {
         "step": {
             "user": {
-                "description": "Add a instance of Bing Wallpaper. If you need help with the configuration have a look here: https://github.com/ndesgranges/bing-wallpaper",
+                "description": "Add a instance of Bing Wallpaper. If you need help with the configuration have a look here: https://github.com/Rodney-Smith/bing-wallpaper",
                 "data": {
                     "name": "Name",
                     "refresh_rate": "Refresh rate of the image in minutes",
@@ -24,7 +24,7 @@
     "options": {
         "step": {
             "init": {
-                "description": "Modify the instance of Bing Wallpaper. If you need help with the configuration have a look here: https://github.com/ndesgranges/bing-wallpaper",
+                "description": "Modify the instance of Bing Wallpaper. If you need help with the configuration have a look here: https://github.com/Rodney-Smith/bing-wallpaper",
                 "data": {
                     "refresh_rate": "Refresh rate of the image in minutes",
                     "index": "Index (offset of the day for the image of the day)",
