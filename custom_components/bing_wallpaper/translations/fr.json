@@ -2,12 +2,12 @@
     "config": {
         "step": {
             "user": {
-                "description": "Ajouter une instance de Bing Wallpaper. Si vous avez besoin d'aide avec la configuration, consultez : https://github.com/Rodney-Smith/bing-wallpaper",
+                "description": "Ajouter une instance de Bing Wallpaper. Pour obtenir de l'aide, utilisez le lien Documentation sur la page de l'intégration.",
                 "data": {
                     "name": "Nom",
                     "refresh_rate": "Fréquence de rafraîchissement de l'image en minutes",
                     "index": "Index (décalage du jour pour l'image du jour)",
-                    "mkt": "Language utilisé par l'API",
+                    "mkt": "Langue utilisée par l'API",
                     "resolution": "Résolution de l'image"
                 }
             }
@@ -24,11 +24,11 @@
     "options": {
         "step": {
             "init": {
-                "description": "Modifier l'instance de Bing Wallpaper. Si vous avez besoin d'aide avec la configuration, consultez : https://github.com/Rodney-Smith/bing-wallpaper",
+                "description": "Modifier l'instance de Bing Wallpaper. Pour obtenir de l'aide, utilisez le lien Documentation sur la page de l'intégration.",
                 "data": {
                     "refresh_rate": "Fréquence de rafraîchissement de l'image en minutes",
                     "index": "Index (décalage du jour pour l'image du jour)",
-                    "mkt": "Language utilisé par l'API",
+                    "mkt": "Langue utilisée par l'API",
                     "resolution": "Résolution de l'image"
                 }
             }
